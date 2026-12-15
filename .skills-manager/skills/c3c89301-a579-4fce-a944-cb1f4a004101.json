@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c3c89301-a579-4fce-a944-cb1f4a004101",
+  "path": "reverse-skill",
+  "path_key": "reverse-skill",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/sjhmars/ai-skill.git",
+    "subpath": "reverse-skill",
+    "branch": null
+  }
+}
