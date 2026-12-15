@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0eac3938-36da-4db7-936d-373abe9a992b",
+  "path": "execute-plan",
+  "path_key": "execute-plan",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

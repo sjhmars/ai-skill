@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6870c9f0-6397-45d0-a5a8-b5dfc98d67be",
+  "path": "vision-reader",
+  "path_key": "vision-reader",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d72660aa-3321-4c6c-a3f8-549ee1cacf7e",
+  "path": "feature-to-requirement",
+  "path_key": "feature-to-requirement",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}
