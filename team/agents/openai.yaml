@@ -1,6 +1,6 @@
 interface:
   display_name: "Team 分步协作"
-  short_description: "在 T3 中选择执行模型，由主模型逐步派工、核对改动并验收测试"
-  default_prompt: "使用 $team，先问我用哪个模型执行，再按当前已确认的计划逐步派工和验收。"
+  short_description: "你选择执行模型，主 Agent 按依赖和文件冲突自动安排并行或串行开发"
+  default_prompt: "使用 $team，先问我用哪个模型执行，再由主 Agent 自动决定哪些步骤可以并行，按已确认的计划派工并验收。"
 policy:
   allow_implicit_invocation: false
