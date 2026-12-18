@@ -1,6 +1,6 @@
 interface:
   display_name: "Team 按功能协作"
-  short_description: "你选择执行模型，主 Agent 按完整功能派工、自动调度并统一验收"
-  default_prompt: "使用 $team，先问我选择哪个执行模型，再按已确认的计划派发完整任务，必要时才拆分，自动安排并行或串行并验收。"
+  short_description: "按完整功能派工，子 Agent 自主获取上下文、调用工具并验证改动"
+  default_prompt: "使用 $team，先问我选择哪个执行模型，再按已确认的计划派发完整任务，必要时才拆分，由子 Agent 按需查阅主会话、自主使用工具，主 Agent 负责调度和验收。"
 policy:
   allow_implicit_invocation: false
